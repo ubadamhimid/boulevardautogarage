@@ -63,7 +63,7 @@
     mapBtn.addEventListener("click", function () {
       var iframe = document.createElement("iframe");
       iframe.title = "Kaart: Boulevard Autogarage, Fluorweg 49j, Amersfoort";
-      iframe.src = "https://maps.google.com/maps?q=Fluorweg%2049j%2C%203812%20RW%20Amersfoort&z=15&output=embed";
+      iframe.src = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1200!2d5.3491366!3d52.1671559!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c6418ef05a161d%3A0x399af7ed817d6993!2sBoulevard%20Autogarage!5e0!3m2!1snl!2snl!4v1796190000000!5m2!1snl!2snl";
       iframe.loading = "lazy";
       iframe.referrerPolicy = "no-referrer-when-downgrade";
       iframe.setAttribute("allowfullscreen", "");

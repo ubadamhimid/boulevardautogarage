@@ -275,3 +275,4 @@ address strong { color: #fff; }
 .side-links a { display: block; padding: 9px 0; border-bottom: 1px solid var(--line); color: var(--silver); text-decoration: none; font-weight: 600; }
 .side-links li:last-child a { border-bottom: 0; }
 .side-links a:hover { color: #fff; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
