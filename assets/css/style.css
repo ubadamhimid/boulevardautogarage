@@ -229,3 +229,49 @@ address strong { color: #fff; }
 .wa-float:hover { transform: scale(1.06); }
 .wa-float svg { width: 32px; height: 32px; fill: #fff; }
 .field input.plate[aria-invalid="true"] { border-color: var(--red); box-shadow: 0 0 0 3px rgba(227,6,31,.25); }
+
+/* Dienst-links in kaarten */
+.service h3 a { text-decoration: none; color: inherit; }
+.service h3 a:hover { color: var(--red); }
+
+/* FAQ */
+.faq { display: grid; gap: 10px; max-width: 860px; }
+.faq details { background: #fff; border: 1px solid #e4e4e7; border-radius: 14px; padding: 0 20px; }
+.faq summary { cursor: pointer; list-style: none; font-weight: 700; padding: 18px 32px 18px 0; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 1.5rem; font-weight: 500; color: var(--red); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { color: #44464c; margin: 0 0 18px; }
+.section-head a { color: var(--red); font-weight: 700; }
+
+/* Footer-links */
+.footer-links { list-style: none; padding: 0; margin: 4px 0 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; font-size: .9rem; }
+.footer-links a { color: var(--silver); }
+.footer-links a:hover { color: #fff; }
+
+/* Dienstpagina's */
+.page-hero { background: radial-gradient(circle at 85% 0%, rgba(227,6,31,.22), transparent 45%), #000; color: #fff; padding: clamp(40px, 7vw, 88px) 0 clamp(40px, 6vw, 72px); }
+.page-hero h1 { font-size: clamp(2.2rem, 1.5rem + 3.4vw, 3.8rem); font-weight: 850; letter-spacing: -0.035em; }
+.page-hero .lead { color: #d9dadd; font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem); max-width: 36em; }
+.page-hero .hero-actions { margin-bottom: 0; }
+.crumbs { display: flex; gap: 8px; font-size: .88rem; color: var(--muted); margin-bottom: 22px; }
+.crumbs a { color: var(--silver); }
+.page-grid { display: grid; gap: 40px; align-items: start; }
+@media (min-width: 960px) { .page-grid { grid-template-columns: 7fr 4fr; gap: 56px; } .side { position: sticky; top: calc(var(--header-h) + 24px); } }
+.prose { font-size: 1.06rem; color: #2a2b30; max-width: 720px; }
+.prose h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem); margin-top: 1.6em; }
+.plain { padding-left: 1.2em; margin: 0 0 1em; }
+.plain li { margin-bottom: 8px; }
+.side { display: grid; gap: 16px; }
+.side-card { background: var(--ink); color: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+.side-card > p:not(.kicker):not(.open-now) { color: var(--silver); font-size: .96rem; }
+.side-card .side-title { color: #fff !important; font-size: 1.25rem !important; font-weight: 800; margin-bottom: 6px; }
+.side-card .btn { margin-top: 10px; }
+.side-card .hours th, .side-card .hours td { padding: 8px 0; font-size: .94rem; }
+.side-card address { font-size: .96rem; margin: 16px 0 8px; }
+.text-link { color: #fff; font-weight: 700; text-decoration: none; }
+.text-link:hover { color: var(--red); }
+.side-links { list-style: none; padding: 0; margin: 0; }
+.side-links a { display: block; padding: 9px 0; border-bottom: 1px solid var(--line); color: var(--silver); text-decoration: none; font-weight: 600; }
+.side-links li:last-child a { border-bottom: 0; }
+.side-links a:hover { color: #fff; }
