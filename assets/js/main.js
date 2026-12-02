@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var WHATSAPP_NUMMER = "31619200279";
+  var WHATSAPP_NUMMER = "31684899661";
 
   // Openingstijden per weekdag (0 = zondag), in minuten na middernacht
   var TIJDEN = {
