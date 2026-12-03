@@ -5,7 +5,7 @@ Statische website (HTML, CSS, JS) voor Boulevard Autogarage, Fluorweg 49j, 3812 
 - `index.html` – de pagina (teksten, SEO, schema.org)
 - `assets/css/style.css` – opmaak
 - `assets/js/main.js` – afspraakformulier → WhatsApp, openingstijden "nu open"
-- `assets/img/` – logo, autofoto, iconen
+- `assets/img/` – logo, (vage) autofoto voor de hero, social-afbeelding, iconen
 - `assets/fonts/inter.woff2` – lettertype Inter (lokaal, geen Google Fonts)
 
 Live via GitHub Pages: https://ubadamhimid.github.io/boulevardautogarage/

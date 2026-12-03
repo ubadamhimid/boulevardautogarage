@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boulevard Autogarage Amersfoort | APK, onderhoud &amp; reparatie</title>
-<meta name="description" content="Garage in Amersfoort aan de Fluorweg. RDW-erkend APK-keuringsstation voor APK, onderhoud, reparaties, banden, remmen, airco en storingsdiagnose. 7 dagen per week open. Plan uw afspraak via WhatsApp.">
+<meta name="description" content="Garage in Amersfoort aan de Fluorweg. RDW-erkend APK-keuringsstation: APK met of zonder afspraak. Ook onderhoud, reparaties, banden, remmen, airco en storingsdiagnose. Ma t/m za open.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="geo.region" content="NL-UT">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="Boulevard Autogarage">
 <meta property="og:title" content="Boulevard Autogarage Amersfoort | APK, onderhoud &amp; reparatie">
-<meta property="og:description" content="Uw garage in Amersfoort. RDW-erkend APK-station, 7 dagen per week open. Plan uw afspraak via WhatsApp.">
+<meta property="og:description" content="Uw garage in Amersfoort. RDW-erkend APK-station, APK met of zonder afspraak. Plan uw afspraak via WhatsApp.">
 <meta property="og:url" content="https://ubadamhimid.github.io/boulevardautogarage/">
 <meta property="og:image" content="https://ubadamhimid.github.io/boulevardautogarage/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,6 @@
 <link rel="manifest" href="site.webmanifest">
 
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/img/auto-1600.webp" imagesrcset="assets/img/auto-900.webp 900w, assets/img/auto-1600.webp 1600w" imagesizes="100vw" type="image/webp">
 <link rel="stylesheet" href="assets/css/style.css">
 
 <script type="application/ld+json">
@@ -62,10 +61,8 @@
   "hasMap": "https://maps.google.com/?cid=4150902606027123091",
   "knowsLanguage": "nl",
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "08:00", "closes": "18:30" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "17:00" }
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00" }
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -109,10 +106,18 @@
   },
   {
    "@type": "Question",
-   "name": "Zijn jullie ook in het weekend open?",
+   "name": "Wat zijn jullie openingstijden?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Ja, wij zijn 7 dagen per week open. Maandag van 8.00 tot 18.30 uur, dinsdag tot en met vrijdag van 8.00 tot 18.00 uur, zaterdag van 9.00 tot 18.00 uur en zondag van 10.00 tot 17.00 uur."
+    "text": "Maandag tot en met vrijdag van 9.00 tot 17.00 uur en zaterdag van 10.00 tot 16.00 uur. Op zondag zijn wij gesloten."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kan ik zonder afspraak langskomen voor de APK?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Voor de APK kunt u met of zonder afspraak bij ons terecht. Kom gewoon langs tijdens openingstijden. Wilt u zeker zijn van een vast tijdstip? Maak dan vooraf een afspraak via WhatsApp: 06 84899661."
    }
   },
   {
@@ -171,14 +176,17 @@
 
   <!-- HERO -->
   <section class="hero">
-    <picture class="hero-bg">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <picture class="hero-bg" aria-hidden="true">
       <source type="image/webp" srcset="assets/img/auto-900.webp 900w, assets/img/auto-1600.webp 1600w" sizes="100vw">
-      <img src="assets/img/auto-1600.jpg" srcset="assets/img/auto-900.jpg 900w, assets/img/auto-1600.jpg 1600w" sizes="100vw" alt="Zwarte auto met het logo van Boulevard Autogarage" width="1600" height="904" fetchpriority="high">
+      <img src="assets/img/auto-1600.jpg" srcset="assets/img/auto-900.jpg 900w, assets/img/auto-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="904">
     </picture>
+    <div class="hero-type" aria-hidden="true"><span>APK</span><span>BOULEVARD</span></div>
     <div class="wrap hero-content">
       <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Garage in Amersfoort</p>
-      <h1>Vakwerk aan uw auto,<br><span>dichtbij huis.</span></h1>
-      <p class="lead">APK, onderhoud, reparatie of een storing? Bij Boulevard Autogarage aan de Fluorweg bent u aan het juiste adres. Duidelijke uitleg, vakkundig werk en 7 dagen per week open.</p>
+      <h1>Vakwerk aan<br>uw auto. <span>Dichtbij huis.</span></h1>
+      <p class="walkin"><strong>APK met of zonder afspraak</strong><span>Kom gewoon langs tijdens openingstijden.</span></p>
+      <p class="lead">APK, onderhoud, reparatie of een storing? Bij Boulevard Autogarage aan de Fluorweg krijgt u duidelijke uitleg en vakkundig werk. Alle merken welkom.</p>
       <div class="hero-actions">
         <a class="btn btn-red" href="#afspraak">Plan uw afspraak</a>
         <a class="btn btn-ghost" href="https://wa.me/31684899661" target="_blank" rel="noopener">
@@ -188,11 +196,18 @@
       </div>
       <ul class="trust" aria-label="Waarom Boulevard Autogarage">
         <li><strong>RDW-erkend</strong><span>APK-keuringsstation</span></li>
-        <li><strong>5,0 <span class="stars" aria-label="5 sterren">★★★★★</span></strong><span>17 Google-reviews</span></li>
-        <li><strong>7 dagen</strong><span>per week open</span></li>
+        <li><strong>5,0 <span class="stars" aria-label="5 sterren">★★★★★</span></strong><span>Google-reviews</span></li>
+        <li><strong>Ma t/m za</strong><span>geopend</span></li>
       </ul>
     </div>
   </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>APK met of zonder afspraak</span><span>RDW-erkend APK-station</span><span>Alle merken welkom</span><span>Ma t/m vr 9.00 – 17.00</span><span>Zaterdag 10.00 – 16.00</span>
+      <span>APK met of zonder afspraak</span><span>RDW-erkend APK-station</span><span>Alle merken welkom</span><span>Ma t/m vr 9.00 – 17.00</span><span>Zaterdag 10.00 – 16.00</span>
+    </div>
+  </div>
 
   <!-- DIENSTEN -->
   <section class="section" id="diensten">
@@ -258,8 +273,8 @@
       </div>
       <div class="usps">
         <div class="usp"><span class="num">01</span><h3>RDW-erkend APK-station</h3><p>De APK-keuring doen we zelf, in onze eigen werkplaats aan de Fluorweg.</p></div>
-        <div class="usp"><span class="num">02</span><h3>7 dagen per week open</h3><p>Ook op zaterdag en zondag kunt u bij ons terecht. Handig als u doordeweeks werkt.</p></div>
-        <div class="usp"><span class="num">03</span><h3>5,0 op Google</h3><p>Beoordeeld met 5 sterren door 17 klanten. Daar zijn we trots op.</p></div>
+        <div class="usp usp-hl"><span class="num">02</span><h3>APK zonder afspraak</h3><p>Kom gewoon langs tijdens openingstijden. Liever een vaste tijd? Plan dan vooraf via WhatsApp.</p></div>
+        <div class="usp"><span class="num">03</span><h3>5,0 op Google</h3><p>Beoordeeld met 5 sterren door onze klanten. Daar zijn we trots op.</p></div>
         <div class="usp"><span class="num">04</span><h3>Duidelijke uitleg</h3><p>We vertellen u eerst wat er aan de hand is. Pas na uw akkoord gaan we aan de slag.</p></div>
       </div>
 
@@ -356,7 +371,8 @@
       <div class="faq">
         <details><summary>Waar zit Boulevard Autogarage?</summary><p>Wij zitten aan de Fluorweg 49j, 3812 RW Amersfoort. Klanten komen uit Amersfoort en omgeving, zoals Leusden, Soest, Baarn, Hoevelaken, Nijkerk en Bunschoten-Spakenburg.</p></details>
         <details><summary>Is Boulevard Autogarage een erkend APK-station?</summary><p>Ja. Wij zijn een RDW-erkend APK-keuringsstation. De APK-keuring doen we zelf, in onze eigen werkplaats.</p></details>
-        <details><summary>Zijn jullie ook in het weekend open?</summary><p>Ja, wij zijn 7 dagen per week open. Maandag van 8.00 tot 18.30 uur, dinsdag tot en met vrijdag van 8.00 tot 18.00 uur, zaterdag van 9.00 tot 18.00 uur en zondag van 10.00 tot 17.00 uur.</p></details>
+        <details><summary>Wat zijn jullie openingstijden?</summary><p>Maandag tot en met vrijdag van 9.00 tot 17.00 uur en zaterdag van 10.00 tot 16.00 uur. Op zondag zijn wij gesloten.</p></details>
+        <details><summary>Kan ik zonder afspraak langskomen voor de APK?</summary><p>Ja. Voor de APK kunt u met of zonder afspraak bij ons terecht. Kom gewoon langs tijdens openingstijden. Wilt u zeker zijn van een vast tijdstip? Maak dan vooraf een afspraak via WhatsApp: 06 84899661.</p></details>
         <details><summary>Hoe maak ik een afspraak?</summary><p>Het snelst via WhatsApp: 06 84899661. Vul het formulier op deze pagina in of stuur ons direct een bericht met uw kenteken en wat u nodig heeft. Bellen kan ook.</p></details>
         <details><summary>Aan welke automerken werken jullie?</summary><p>Bij ons zijn alle merken welkom, voor APK, onderhoud, reparatie en storingsdiagnose.</p></details>
         <details><summary>Weet ik vooraf wat er aan mijn auto gebeurt?</summary><p>Ja. We vertellen u eerst wat er aan de hand is en wat we willen doen. Pas na uw akkoord gaan we aan de slag.</p></details>
@@ -368,19 +384,20 @@
     <div class="wrap info">
       <div class="hours-card">
         <p class="kicker">Openingstijden</p>
-        <h2>7 dagen per week open</h2>
+        <h2>Ma t/m za geopend</h2>
         <p class="open-now" id="open-now" aria-live="polite"></p>
         <table class="hours">
           <tbody>
-            <tr data-days="1"><th scope="row">Maandag</th><td>8.00 – 18.30</td></tr>
-            <tr data-days="2"><th scope="row">Dinsdag</th><td>8.00 – 18.00</td></tr>
-            <tr data-days="3"><th scope="row">Woensdag</th><td>8.00 – 18.00</td></tr>
-            <tr data-days="4"><th scope="row">Donderdag</th><td>8.00 – 18.00</td></tr>
-            <tr data-days="5"><th scope="row">Vrijdag</th><td>8.00 – 18.00</td></tr>
-            <tr data-days="6"><th scope="row">Zaterdag</th><td>9.00 – 18.00</td></tr>
-            <tr data-days="0"><th scope="row">Zondag</th><td>10.00 – 17.00</td></tr>
+            <tr data-days="1"><th scope="row">Maandag</th><td>9.00 – 17.00</td></tr>
+            <tr data-days="2"><th scope="row">Dinsdag</th><td>9.00 – 17.00</td></tr>
+            <tr data-days="3"><th scope="row">Woensdag</th><td>9.00 – 17.00</td></tr>
+            <tr data-days="4"><th scope="row">Donderdag</th><td>9.00 – 17.00</td></tr>
+            <tr data-days="5"><th scope="row">Vrijdag</th><td>9.00 – 17.00</td></tr>
+            <tr data-days="6"><th scope="row">Zaterdag</th><td>10.00 – 16.00</td></tr>
+            <tr data-days="0" class="closed"><th scope="row">Zondag</th><td>Gesloten</td></tr>
           </tbody>
         </table>
+        <p class="hours-note"><strong>APK met of zonder afspraak.</strong> Kom gewoon langs tijdens openingstijden.</p>
       </div>
 
       <div class="contact-card" id="contact">
