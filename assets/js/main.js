@@ -3,15 +3,15 @@
 
   var WHATSAPP_NUMMER = "31684899661";
 
-  // Openingstijden per weekdag (0 = zondag), in minuten na middernacht
+  // Openingstijden per weekdag (0 = zondag), in minuten na middernacht. null = gesloten
   var TIJDEN = {
-    0: [600, 1020],  // zo 10.00 – 17.00
-    1: [480, 1110],  // ma 8.00 – 18.30
-    2: [480, 1080],
-    3: [480, 1080],
-    4: [480, 1080],
-    5: [480, 1080],
-    6: [540, 1080]   // za 9.00 – 18.00
+    0: null,         // zo gesloten
+    1: [540, 1020],  // ma 9.00 – 17.00
+    2: [540, 1020],
+    3: [540, 1020],
+    4: [540, 1020],
+    5: [540, 1020],
+    6: [600, 960]    // za 10.00 – 16.00
   };
   var DAGEN = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
 
@@ -43,12 +43,13 @@
   var status = document.getElementById("open-now");
   if (status) {
     var t = TIJDEN[nu.dag];
-    if (nu.min >= t[0] && nu.min < t[1]) {
+    if (t && nu.min >= t[0] && nu.min < t[1]) {
       status.textContent = "Nu geopend, tot " + fmt(t[1]) + " uur";
       status.classList.add("is-open");
     } else {
-      var volgende = nu.min < t[0] ? nu.dag : (nu.dag + 1) % 7;
-      var wanneer = volgende === nu.dag ? "vandaag" : (volgende === (nu.dag + 1) % 7 ? "morgen" : DAGEN[volgende]);
+      var volgende = (t && nu.min < t[0]) ? nu.dag : (nu.dag + 1) % 7;
+      while (!TIJDEN[volgende]) volgende = (volgende + 1) % 7;
+      var wanneer = volgende === nu.dag ? "vandaag" : (volgende === (nu.dag + 1) % 7 ? "morgen" : "op " + DAGEN[volgende]);
       status.textContent = "Nu gesloten, " + wanneer + " weer open vanaf " + fmt(TIJDEN[volgende][0]) + " uur";
       status.classList.add("is-closed");
     }
