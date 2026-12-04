@@ -20,7 +20,7 @@
   --text-dark: #18191c;
   --radius: 14px;
   --wrap: 1180px;
-  --header-h: 72px;
+  --header-h: 84px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -71,7 +71,7 @@ p { margin: 0 0 1em; }
   border-bottom: 1px solid rgba(255,255,255,.06);
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 100%; gap: 20px; }
-.brand img { height: 52px; width: auto; }
+.brand img { height: 70px; width: auto; }
 .nav { display: none; gap: 28px; }
 .nav a { color: var(--silver); text-decoration: none; font-weight: 600; font-size: .95rem; transition: color .2s; }
 .nav a:hover { color: #fff; }
@@ -103,7 +103,7 @@ p { margin: 0 0 1em; }
 .hero-type span:first-child { font-size: clamp(12rem, 30vw, 30rem); color: transparent; -webkit-text-stroke: 2px rgba(227,6,31,.55); }
 .hero-type span:last-child { font-size: clamp(3rem, 8vw, 8rem); color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.14); margin-top: .1em; letter-spacing: -.02em; }
 .hero-content { padding-top: clamp(56px, 9vw, 112px); padding-bottom: clamp(56px, 8vw, 104px); max-width: var(--wrap); }
-.hero h1 { font-size: clamp(2.8rem, 1.6rem + 5.4vw, 5.6rem); font-weight: 900; max-width: 11em; letter-spacing: -0.045em; line-height: .98; font-style: italic; text-transform: none; }
+.hero h1 { font-size: clamp(2rem, 1.3rem + 2.8vw, 3.4rem); font-weight: 900; max-width: 16em; letter-spacing: -0.045em; line-height: .98; font-style: italic; text-transform: none; }
 .hero h1 span { display: block; color: transparent; -webkit-text-stroke: 2px var(--silver); font-style: italic; }
 .hero .lead { font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem); color: #c9cace; max-width: 32em; }
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; color: var(--silver); margin-bottom: 22px; }
@@ -326,3 +326,38 @@ address strong { color: #fff; }
 .page-hero h1 { font-weight: 900; font-style: italic; letter-spacing: -0.045em; }
 .page-hero { border-bottom: 4px solid var(--red); background: radial-gradient(circle at 85% 0%, rgba(227,6,31,.26), transparent 45%), repeating-linear-gradient(0deg, transparent 0 63px, rgba(255,255,255,.035) 63px 64px), repeating-linear-gradient(90deg, transparent 0 63px, rgba(255,255,255,.035) 63px 64px), #000; }
 .page-hero .walkin { margin-top: 6px; }
+
+/* ---------- Groot logo in hero + slogan ---------- */
+.hero-logo { display: block; width: clamp(240px, 34vw, 420px); height: auto; margin: 0 0 18px -8px; filter: drop-shadow(0 10px 30px rgba(227,6,31,.25)); }
+.hero h1 em { font-style: italic; color: var(--red); }
+.hero h1 span { -webkit-text-stroke-width: 1.5px; }
+@media (max-width: 520px) { .hero-logo { margin: 0 auto 14px; width: 78vw; } }
+
+/* ---------- Aanbiedingen ---------- */
+.offers { background: #0f1012; color: #fff; }
+.offers .section-head p:last-child { color: var(--muted); }
+.offers-grid { display: grid; gap: 22px; }
+@media (min-width: 960px) { .offers-grid { grid-template-columns: 7fr 5fr; align-items: stretch; } }
+.promo-card { position: relative; background: #fff; color: var(--text-dark); border-radius: var(--radius); padding: 48px 22px 26px; box-shadow: 0 0 0 3px var(--red), 0 20px 50px rgba(227,6,31,.25); }
+.promo-card::before { content: ""; position: absolute; inset: 8px; border: 2px dashed rgba(227,6,31,.45); border-radius: 9px; pointer-events: none; }
+.promo-label { position: absolute; top: -16px; left: -8px; margin: 0; background: var(--red); color: #fff; font-weight: 900; font-style: italic; text-transform: uppercase; font-size: 1.1rem; letter-spacing: .02em; padding: 9px 34px 9px 18px; clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%); }
+.promo-label span { font-weight: 600; font-style: normal; text-transform: none; font-size: .85rem; color: #ffe3e6; margin-left: 6px; }
+.promo-card { display: flex; flex-direction: column; justify-content: center; }
+.promo-items { display: grid; grid-template-columns: 1fr 1fr; }
+.promo-item { text-align: center; padding: 0 10px; }
+.promo-item + .promo-item { border-left: 1px solid #e4e4e7; }
+.promo-name { margin: 0; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; font-size: 1.05rem; }
+.promo-from { margin: 2px 0 0; color: #6b6d73; font-weight: 600; font-size: .9rem; }
+.promo-price { margin: 0 0 12px; font-weight: 900; font-style: italic; color: var(--red); font-size: clamp(3rem, 2rem + 4vw, 4.6rem); line-height: 1; letter-spacing: -.04em; }
+.promo-price sup { font-size: .5em; vertical-align: .8em; letter-spacing: 0; }
+.gratis-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.gratis-list li { background: var(--ink); border: 1px solid var(--line); border-left: 5px solid var(--red); border-radius: 10px; padding: 16px 18px; display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: baseline; }
+.gratis-list strong { color: var(--red); font-weight: 900; font-style: italic; text-transform: uppercase; font-size: 1.15rem; grid-row: span 2; }
+.gratis-list span { font-weight: 800; font-size: 1.08rem; }
+.gratis-list small { color: var(--muted); font-size: .9rem; grid-column: 2; }
+.side-offer .promo-price { font-size: 2.4rem; margin: 0; }
+@media (max-width: 600px) {
+  .promo-card { padding-top: 76px; }
+  .promo-label span { display: block; margin: 2px 0 0; }
+  .promo-item { padding: 0 4px; }
+}
